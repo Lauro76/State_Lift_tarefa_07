@@ -1,0 +1,52 @@
+body {
+  background-color: #f4f4f4;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: rgb(127, 191, 229);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #b30000;
+}
+
+.campo-nome {
+  margin: 20px 0;
+}
+.campo-nome label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.campo-nome input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  text-align: left;
+  font-size: 18px;      
+  color: #333;   
+}
+
+.mensagem {
+  font-size: 18px;
+  color: #333;
+  margin-top: 20px;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #504a38;
+}
